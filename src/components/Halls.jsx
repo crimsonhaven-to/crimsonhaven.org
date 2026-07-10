@@ -1,0 +1,87 @@
+const ORG = "https://github.com/crimsonhaven-to";
+
+const HALLS = [
+  {
+    name: "crimson-backend",
+    role: "The brain",
+    body: "Metadata, accounts, the login wall, grants and orchestration. It knows everything — and it deliberately scrapes nothing.",
+    stack: "Python · FastAPI · PostgreSQL",
+    href: `${ORG}/crimson-backend`,
+  },
+  {
+    name: "crimson-client",
+    role: "The face",
+    body: "The React single-page app your visitors actually see and click — search, catalogue, player — and the host for the in-browser sources engine.",
+    stack: "React 19 · Vite · Tailwind CSS 4",
+    href: `${ORG}/crimson-client`,
+  },
+  {
+    name: "crimson-proxy",
+    role: "The edge",
+    body: "A signed, HLS-aware CORS relay on free edge hosting that carries heavy video bytes so your own server never has to.",
+    stack: "TypeScript · Nitro · Netlify / Cloudflare",
+    href: `${ORG}/crimson-proxy`,
+  },
+  {
+    name: "crimson-extension",
+    role: "The familiar",
+    body: "A tiny browser companion that unlocks the smoothest, most direct playback. One button, no build step, and it holds no secrets.",
+    stack: "Plain JavaScript · Chromium MV3",
+    href: `${ORG}/crimson-extension`,
+  },
+  {
+    name: "your sources",
+    role: "The secret",
+    body: "Your own private repository of stream providers — the only piece that knows how to find streams. The public stack deliberately ships none.",
+    stack: "TypeScript · private & yours",
+    href: "https://docs.crimsonhaven.to/self-hosting/sources/",
+    private: true,
+  },
+  {
+    name: "crimson-docs",
+    role: "The Royal Archives",
+    body: "Every hall of the castle, explained by Lumi herself — from a 30-minute quick start to production Swarm clusters.",
+    stack: "Astro · Starlight",
+    href: `${ORG}/crimson-docs`,
+  },
+];
+
+export default function Halls() {
+  return (
+    <section className="section" id="the-five-halls">
+      <p className="eyebrow">What we build</p>
+      <h2>The five halls of the castle</h2>
+      <p className="section-lead">
+        Crimson Haven is split across five small repositories under{" "}
+        <a href={ORG} target="_blank" rel="noreferrer">
+          crimsonhaven-to
+        </a>
+        . Four are public; one — your sources — is private and yours. A sixth
+        hall, the Archives, documents them all.
+      </p>
+      <div className="card-grid card-grid-3">
+        {HALLS.map((h) => (
+          <a
+            className="card card-link"
+            key={h.name}
+            href={h.href}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <div className="card-head">
+              <h3>
+                <code>{h.name}</code>
+              </h3>
+              <span className={`pill${h.private ? " pill-private" : ""}`}>
+                {h.private ? "private" : "public"}
+              </span>
+            </div>
+            <p className="card-role">{h.role}</p>
+            <p>{h.body}</p>
+            <p className="card-stack">{h.stack}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+  );
+}
