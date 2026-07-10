@@ -10,6 +10,7 @@ export default function Footer() {
           </p>
         </div>
         <nav className="footer-links" aria-label="Footer">
+          <a href="/about/">About us — the court</a>
           <a href="https://github.com/crimsonhaven-to" target="_blank" rel="noreferrer">
             GitHub — crimsonhaven-to
           </a>

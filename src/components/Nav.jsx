@@ -6,14 +6,16 @@ export default function Nav() {
   return (
     <header className="nav">
       <div className="nav-inner">
-        <a className="nav-brand" href="#top" aria-label="Crimson Haven — back to top">
+        <a className="nav-brand" href="/" aria-label="Crimson Haven — home">
           <img src={lumi} alt="" width="34" height="34" />
           <span>Crimson Haven</span>
         </a>
         <nav className="nav-links" aria-label="Sections">
-          <a href="#what-we-do">What we do</a>
-          <a href="#the-five-halls">What we build</a>
-          <a href="#the-doctrine">The doctrine</a>
+          {/* Root-relative anchors so they work from /about/ too. */}
+          <a href="/#what-we-do">What we do</a>
+          <a href="/#the-five-halls">What we build</a>
+          <a href="/#the-doctrine">The doctrine</a>
+          <a href="/about/">About us</a>
           <a href="https://docs.crimsonhaven.to" target="_blank" rel="noreferrer">
             The Archives
           </a>
