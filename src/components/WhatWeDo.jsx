@@ -1,7 +1,7 @@
 const PILLARS = [
   {
     title: "A sanctuary, not a service",
-    body: "We host nothing and run nothing for you. Crimson Haven is software you raise on your own server — your members, your catalogue, your rules. Every instance is its own castle.",
+    body: "We host nothing and run nothing for you. Crimson Haven is software you raise on your own server: your members, your catalogue, your rules. Every instance is its own castle.",
     icon: "🏰",
   },
   {
@@ -11,7 +11,7 @@ const PILLARS = [
   },
   {
     title: "Open source, heart-first",
-    body: "Everything public ships under MIT. Take it, fork it, remix it, build something lovely with it — we only ask (as a kindness, not a clause) for a little link back home.",
+    body: "Everything public ships under MIT. Take it, fork it, remix it, build something lovely with it; we only ask (as a kindness, not a clause) for a little link back home.",
     icon: "🩸",
   },
 ];
@@ -25,7 +25,7 @@ export default function WhatWeDo() {
         Crimson Haven is a <strong>self-hostable streaming sanctuary</strong>.
         You run it on your own server; your members log in behind a
         members-only wall and browse a beautiful catalogue of titles with rich
-        metadata, accounts, favorites and watch-progress sync — movies, series,
+        metadata, accounts, favorites and watch-progress sync. Movies, series,
         anime, manga, live TV and your own local library, all under one roof.
       </p>
       <div className="card-grid card-grid-3">

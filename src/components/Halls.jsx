@@ -4,14 +4,14 @@ const HALLS = [
   {
     name: "crimson-backend",
     role: "The brain",
-    body: "Metadata, accounts, the login wall, grants and orchestration. It knows everything — and it deliberately scrapes nothing.",
+    body: "Metadata, accounts, the login wall, grants and orchestration across 124 API operations. It knows everything, and it deliberately scrapes nothing.",
     stack: "Python · FastAPI · PostgreSQL",
     href: `${ORG}/crimson-backend`,
   },
   {
     name: "crimson-client",
     role: "The face",
-    body: "The React single-page app your visitors actually see and click — search, catalogue, player — and the host for the in-browser sources engine.",
+    body: "The React single-page app your visitors actually see and click (search, catalogue, the Crimson Player) and the host for the in-browser sources engine.",
     stack: "React 19 · Vite · Tailwind CSS 4",
     href: `${ORG}/crimson-client`,
   },
@@ -32,7 +32,7 @@ const HALLS = [
   {
     name: "your sources",
     role: "The secret",
-    body: "Your own private repository of stream providers — the only piece that knows how to find streams. The public stack deliberately ships none.",
+    body: "Your own private repository of stream providers, the only piece that knows how to find streams. The public stack deliberately ships none.",
     stack: "TypeScript · private & yours",
     href: "https://docs.crimsonhaven.to/self-hosting/sources/",
     private: true,
@@ -40,7 +40,7 @@ const HALLS = [
   {
     name: "crimson-docs",
     role: "The Royal Archives",
-    body: "Every hall of the castle, explained by Lumi herself — from a 30-minute quick start to production Swarm clusters.",
+    body: "Every hall of the castle, explained by Lumi herself, from a 30-minute quick start to production Swarm clusters and the Nightshade privacy wing.",
     stack: "Astro · Starlight",
     href: `${ORG}/crimson-docs`,
   },
@@ -56,7 +56,7 @@ export default function Halls() {
         <a href={ORG} target="_blank" rel="noreferrer">
           crimsonhaven-to
         </a>
-        . Four are public; one — your sources — is private and yours. A sixth
+        . Four are public; one (your sources) is private and yours. A sixth
         hall, the Archives, documents them all.
       </p>
       <div className="card-grid card-grid-3">

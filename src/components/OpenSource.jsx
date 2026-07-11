@@ -20,7 +20,7 @@ export default function OpenSource() {
             >
               crimsonhaven-to
             </a>{" "}
-            in anything you build on top. Not a legal demand — just a kindness
+            in anything you build on top. Not a legal demand, just a kindness
             between mortals and curators.
           </p>
           <div className="hero-actions">

@@ -1,6 +1,6 @@
 {
   "name": "crimsonhaven-org",
-  "description": "The front gate of the castle — the public face of Crimson Haven at crimsonhaven.org.",
+  "description": "The front gate of the castle: the public face of Crimson Haven at crimsonhaven.org.",
   "private": true,
   "version": "1.0.0",
   "type": "module",

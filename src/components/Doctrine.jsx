@@ -1,11 +1,11 @@
 const UPSHOTS = [
   {
     title: "Bandwidth that scales kindly",
-    body: "Your server's cost scales with how many titles and members you have — not how many hours people watch. Video bytes flow CDN → viewer, skipping your server almost entirely.",
+    body: "Your server's cost scales with how many titles and members you have, not how many hours people watch. Video bytes flow CDN → viewer, skipping your server almost entirely.",
   },
   {
     title: "Public repositories, safe to share",
-    body: "The open-source stack contains no scrapers and ships no streaming providers at all. What we publish is the castle — not the keys.",
+    body: "The open-source stack contains no scrapers and ships no streaming providers at all. What we publish is the castle, not the keys.",
   },
   {
     title: "Your secrets stay yours",
@@ -25,7 +25,7 @@ export default function Doctrine() {
         The backend does not scrape or resolve third-party streaming sites.
       </blockquote>
       <p className="section-lead">
-        In older designs, a streaming server fetches every video itself —
+        In older designs, a streaming server fetches every video itself:
         heavy, slow and fraught. Crimson Haven was deliberately split so the{" "}
         <strong>backend stays the brain</strong> (metadata, identity, secrets,
         orchestration) while the finding-and-fetching of streams happens in
@@ -44,7 +44,7 @@ export default function Doctrine() {
         <p className="lumi-says-label">Lumi says</p>
         <p>
           You do <strong>not</strong> need all five halls to begin. A backend, a
-          database and the client are enough to log in and browse — add the
+          database and the client are enough to log in and browse; add the
           proxy, the companion and your sources as you grow. The{" "}
           <a
             href="https://docs.crimsonhaven.to/getting-started/quick-start/"

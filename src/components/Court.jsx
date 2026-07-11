@@ -2,31 +2,31 @@ import lumi from "/lumi.png";
 import { GitHubIcon } from "./Nav.jsx";
 
 // Avatars are hotlinked via github.com/<login>.png, which always redirects to
-// the member's *current* avatar — no stale copies to maintain in the repo.
+// the member's *current* avatar, so there are no stale copies in the repo.
 const CURATORS = [
   {
     login: "4G0NYY",
     name: "4G0NYY",
-    title: "The Castellan — founder & architect",
+    title: "The Castellan · founder & architect",
     bio: "Just a guy who's far too bored. Crimson Haven is what that boredom built: five halls, one castle, all open source.",
   },
   {
     login: "Sige0",
     name: "Sige",
-    title: "Curator — keeper of the zero space",
+    title: "Curator · keeper of the zero space",
     bio: "Builds in the quiet between the walls. Also haunts a corner of the web of their own:",
     link: { href: "https://zer0space.com", label: "zer0space.com" },
   },
   {
     login: "abyss-furina",
     name: "abyss-furina",
-    title: "Curator — heart of the abyss",
-    bio: "Keeper of the deeper vaults. Her whole GitHub bio reads “@4G0NYY <3” — the castle approves.",
+    title: "Curator · heart of the abyss",
+    bio: "Keeper of the deeper vaults. Her whole GitHub bio reads “@4G0NYY <3”. The castle approves.",
   },
   {
     login: "ruski3",
     name: "ruski3",
-    title: "Curator — works from the shadows",
+    title: "Curator · works from the shadows",
     bio: "No bio, no fuss. The quietest halls keep the deepest secrets. 🦇",
   },
 ];
@@ -40,8 +40,8 @@ export default function Court() {
         Every castle has its keepers. These are the curators of{" "}
         <a href="https://github.com/crimsonhaven-to" target="_blank" rel="noreferrer">
           crimsonhaven-to
-        </a>{" "}
-        — the mortals who raise the walls, tend the halls and keep the crimson
+        </a>
+        , the mortals who raise the walls, tend the halls and keep the crimson
         glow burning. Presented, naturally, by their Queen.
       </p>
 
@@ -55,11 +55,11 @@ export default function Court() {
         />
         <div>
           <h2>Luminas Crimsonveil</h2>
-          <p className="card-role">Her Majesty — the voice of the Haven</p>
+          <p className="card-role">Her Majesty · the voice of the Haven</p>
           <p>
             "Lumi to my friends. I preside over the archives, narrate the
             documentation and greet every mortal at the front gate. The
-            curators below do the actual mortal work — I mostly look
+            curators below do the actual mortal work; I mostly look
             magnificent and take the credit. ( ^ . ^ )"
           </p>
         </div>
@@ -109,7 +109,7 @@ export default function Court() {
       <aside className="lumi-says">
         <p className="lumi-says-label">Lumi says</p>
         <p>
-          Want to join the court? The gates are open — everything we build is{" "}
+          Want to join the court? The gates are open: everything we build is{" "}
           <a href="https://github.com/crimsonhaven-to" target="_blank" rel="noreferrer">
             on GitHub
           </a>

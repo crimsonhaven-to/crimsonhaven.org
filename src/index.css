@@ -1,5 +1,5 @@
 /*
-  crimsonhaven.org — the front gate of the castle.
+  crimsonhaven.org, the front gate of the castle.
 
   The palette is the crimson scale lifted verbatim from crimson-client (and
   crimson-docs), so the org page reads as the same building. The animated mesh
@@ -120,7 +120,7 @@ h3 {
   will-change: transform, opacity;
 }
 
-/* Deep primary crimson — the dominant, slow-moving glow (top-left). Animated. */
+/* Deep primary crimson: the dominant, slow-moving glow (top-left). Animated. */
 .mesh-blob-1 {
   top: -22vmax;
   left: -15vmax;
@@ -129,7 +129,7 @@ h3 {
   animation: mesh-drift-1 26s ease-in-out infinite;
 }
 
-/* Dark wine — anchors the bottom-right with depth. The second animated layer. */
+/* Dark wine: anchors the bottom-right with depth. The second animated layer. */
 .mesh-blob-2 {
   bottom: -25vmax;
   right: -18vmax;
@@ -138,7 +138,7 @@ h3 {
   animation: mesh-drift-2 32s ease-in-out infinite;
 }
 
-/* Piercing neon accent — a regal spark of brightness. Static. */
+/* Piercing neon accent: a regal spark of brightness. Static. */
 .mesh-blob-3 {
   top: 25%;
   right: 5%;
@@ -148,7 +148,7 @@ h3 {
   opacity: 0.28;
 }
 
-/* Muted rose mid-tone — softens the lower-left. Static. */
+/* Muted rose mid-tone: softens the lower-left. Static. */
 .mesh-blob-4 {
   bottom: 5%;
   left: -10vmax;
@@ -387,7 +387,7 @@ main {
   gap: 0.9rem;
 }
 
-/* The wide banner artwork (2048×768) — framed like a castle window. */
+/* The wide banner artwork (2048×768), framed like a castle window. */
 .hero-art {
   margin-top: 3.2rem;
 }
@@ -684,6 +684,273 @@ main {
   .open-source-art {
     max-height: 15rem;
   }
+}
+
+/* ==========================================================================
+   Stats strip (under the hero)
+   ========================================================================== */
+.stats-section {
+  padding: 1.5rem 0 0;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1.2rem;
+  margin: 0;
+  padding: 1.5rem 1.8rem;
+  border: 1px solid var(--hairline);
+  border-radius: 1.4rem;
+  background: var(--surface);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column-reverse; /* value above label, markup stays dt/dd */
+  text-align: center;
+}
+
+.stat-value {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 800;
+  line-height: 1.15;
+  background: linear-gradient(
+    120deg,
+    var(--crimson-200),
+    var(--crimson-500) 70%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.stat-label {
+  margin-top: 0.3rem;
+  font-size: 0.78rem;
+  color: var(--crimson-300);
+  line-height: 1.35;
+}
+
+@media (max-width: 980px) {
+  .stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================================================================
+   The journey (numbered steps) & subheadings
+   ========================================================================== */
+.subheading {
+  margin-top: 3rem;
+  font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+}
+
+.journey {
+  list-style: none;
+  counter-reset: step;
+  margin: 2rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+  max-width: 52rem;
+}
+
+.journey li {
+  counter-increment: step;
+  position: relative;
+  padding: 1.05rem 1.3rem 1.05rem 3.7rem;
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 1rem;
+  color: var(--crimson-200);
+  font-size: 0.98rem;
+}
+
+.journey li::before {
+  content: counter(step);
+  position: absolute;
+  left: 1.15rem;
+  top: 1.1rem;
+  width: 1.75rem;
+  height: 1.75rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(160deg, var(--crimson-500), var(--crimson-700));
+  color: var(--crimson-50);
+  font-weight: 800;
+  font-size: 0.85rem;
+  box-shadow: 0 0 14px rgba(255, 0, 60, 0.4);
+}
+
+.journey strong {
+  color: var(--crimson-50);
+}
+
+/* ==========================================================================
+   The New System (walls, environments, routing rule)
+   ========================================================================== */
+.walls {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+}
+
+.wall-chip {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--crimson-700);
+  color: var(--crimson-300);
+  background: rgba(255, 0, 60, 0.06);
+}
+
+.card-grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 1080px) {
+  .card-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .card-grid-4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.env-badge {
+  display: inline-block;
+  font-weight: 800;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--crimson-400);
+  border: 1px solid var(--crimson-500);
+  border-radius: 0.5rem;
+  padding: 0.12rem 0.55rem;
+  margin-bottom: 0.75rem;
+  background: rgba(255, 0, 60, 0.08);
+}
+
+.routing-rule {
+  margin-top: 2rem;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+}
+
+/* ==========================================================================
+   Raise your castle (deployment ladder)
+   ========================================================================== */
+.ladder {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 1.8rem;
+}
+
+.ladder-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.ladder-step {
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--crimson-100);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ladder-item:last-child .ladder-step {
+  border-color: var(--crimson-500);
+  color: var(--crimson-300);
+  background: rgba(255, 0, 60, 0.08);
+}
+
+.ladder-arrow {
+  color: var(--crimson-400);
+  font-weight: 700;
+}
+
+.castle-actions {
+  margin-top: 2.2rem;
+}
+
+/* ==========================================================================
+   Q&A (Lumi answers)
+   ========================================================================== */
+.faq-list {
+  margin-top: 2rem;
+  display: grid;
+  gap: 0.8rem;
+  max-width: 52rem;
+}
+
+.faq-item {
+  border: 1px solid var(--hairline);
+  border-radius: 1rem;
+  background: var(--surface);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-item[open],
+.faq-item:hover {
+  border-color: var(--crimson-500);
+  box-shadow: 0 0 22px rgba(255, 0, 60, 0.14);
+}
+
+.faq-item summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1rem 1.3rem;
+  font-weight: 700;
+  color: var(--crimson-50);
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  flex-shrink: 0;
+  color: var(--crimson-400);
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+.faq-item[open] summary::after {
+  content: "×";
+}
+
+.faq-item p {
+  margin: 0;
+  padding: 0 1.3rem 1.15rem;
+  color: var(--crimson-200);
+  font-size: 0.97rem;
 }
 
 /* ==========================================================================

@@ -6,13 +6,13 @@ export default function Footer() {
           <p className="footer-title">Crimson Haven</p>
           <p className="footer-note">
             "Thank you for visiting the front gate. May your streams be swift
-            and your servers cold. ( ^ . ^ )" — Lumi
+            and your servers cold. ( ^ . ^ )" · Lumi
           </p>
         </div>
         <nav className="footer-links" aria-label="Footer">
-          <a href="/about/">About us — the court</a>
+          <a href="/about/">About us · the court</a>
           <a href="https://github.com/crimsonhaven-to" target="_blank" rel="noreferrer">
-            GitHub — crimsonhaven-to
+            GitHub · crimsonhaven-to
           </a>
           <a href="https://docs.crimsonhaven.to" target="_blank" rel="noreferrer">
             The Royal Archives (docs)

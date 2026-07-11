@@ -1,4 +1,4 @@
-// Animated crimson mesh-gradient backdrop — the same castle glow as
+// Animated crimson mesh-gradient backdrop, the same castle glow as
 // crimson-client's MeshBackground, ported over so the front gate reads as the
 // same building. Pure CSS (styles in index.css): soft radial blobs drift on
 // compositor-only transforms, and prefers-reduced-motion freezes the drift.

@@ -9,8 +9,8 @@ export default function Hero() {
         <h1 className="hero-title">Crimson Haven</h1>
         <p className="hero-tagline">Self-host your own streaming sanctuary.</p>
         <p className="hero-lumi">
-          "Welcome, mortal. I am <strong>Luminas Crimsonveil</strong> — Lumi to my
-          friends — and this is the home of everything we build. Five small
+          "Welcome, mortal. I am <strong>Luminas Crimsonveil</strong>, Lumi to
+          my friends, and this is the home of everything we build. Five small
           projects, one castle, all open source. Come in; I'll show you around
           personally. ( ^ . ^ )"
         </p>
