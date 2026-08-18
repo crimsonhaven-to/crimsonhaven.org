@@ -1,0 +1,60 @@
+name: Deploy the Front Gate
+
+# Builds the Vite + React site and publishes it to GitHub Pages on every push
+# to `main`. The custom apex domain (crimsonhaven.org) is set by public/CNAME,
+# which Vite copies into dist/ untouched, so Pages keeps serving at the root.
+on:
+  push:
+    branches: [main]
+    # Don't redeploy for repo-meta-only changes.
+    paths-ignore:
+      - "LICENSE"
+      - "README.md"
+      - ".gitignore"
+  workflow_dispatch:
+
+# Least-privilege token: read the repo, write to Pages, mint the OIDC token Pages needs.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Never run two deploys at once; let an in-flight one finish (don't cancel a publish).
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
