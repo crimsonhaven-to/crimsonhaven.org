@@ -7,8 +7,8 @@ play, the E0 to E3 ladder, the 30-minute quick start and Lumi's Q&A. Open the
 devtools console for a small surprise. 🦇
 
 Live at **[crimsonhaven.org](https://crimsonhaven.org)** · Docs at
-**[docs.crimsonhaven.to](https://docs.crimsonhaven.to)** · Everything else at
-**[`crimsonhaven-to`](https://github.com/crimsonhaven-to)**.
+**[docs.crimsonhaven.org](https://docs.crimsonhaven.org)** · Everything else at
+**[`crimsonhaven-to`](https://gitlab.ramon.moe/crimsonhaven-to)**.
 
 ## The stack
 
@@ -41,7 +41,7 @@ fork it, remix it, build something lovely with it. ( ˶ ˆ ᗜ ˆ ˶ )
 
 A tiny request from Lumi, heart-to-heart 🩸: the MIT license only asks that you
 keep the copyright notice, but I'd *so* appreciate it if you also left a little
-link back to the original home, [`crimsonhaven-to`](https://github.com/crimsonhaven-to),
+link back to the original home, [`crimsonhaven-to`](https://gitlab.ramon.moe/crimsonhaven-to),
 in anything you build on top of this. It's not a legal demand, just a kindness
 between mortals and curators. It helps others find their way home to the source,
 and it makes my little undead heart flutter. Thank you for being wonderful! ( ^ . ^ )

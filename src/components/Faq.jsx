@@ -35,7 +35,7 @@ export default function Faq() {
       <p className="section-lead">
         The most common questions mortals bring to the gate, answered plainly.
         The full Q&A lives in{" "}
-        <a href="https://docs.crimsonhaven.to/help/faq/" target="_blank" rel="noreferrer">
+        <a href="https://docs.crimsonhaven.org/help/faq/" target="_blank" rel="noreferrer">
           the Royal Archives
         </a>
         .

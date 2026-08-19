@@ -11,14 +11,14 @@ export default function Footer() {
         </div>
         <nav className="footer-links" aria-label="Footer">
           <a href="/about/">About us · the court</a>
-          <a href="https://github.com/crimsonhaven-to" target="_blank" rel="noreferrer">
+          <a href="https://gitlab.ramon.moe/crimsonhaven-to" target="_blank" rel="noreferrer">
             GitHub · crimsonhaven-to
           </a>
-          <a href="https://docs.crimsonhaven.to" target="_blank" rel="noreferrer">
+          <a href="https://docs.crimsonhaven.org" target="_blank" rel="noreferrer">
             The Royal Archives (docs)
           </a>
           <a
-            href="https://github.com/crimsonhaven-to/crimsonhaven.org"
+            href="https://gitlab.ramon.moe/crimsonhaven-to/crimsonhaven.org"
             target="_blank"
             rel="noreferrer"
           >

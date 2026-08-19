@@ -38,7 +38,7 @@ export default function Court() {
       <h1 className="court-title">The court of the castle</h1>
       <p className="section-lead">
         Every castle has its keepers. These are the curators of{" "}
-        <a href="https://github.com/crimsonhaven-to" target="_blank" rel="noreferrer">
+        <a href="https://gitlab.ramon.moe/crimsonhaven-to" target="_blank" rel="noreferrer">
           crimsonhaven-to
         </a>
         , the mortals who raise the walls, tend the halls and keep the crimson
@@ -110,7 +110,7 @@ export default function Court() {
         <p className="lumi-says-label">Lumi says</p>
         <p>
           Want to join the court? The gates are open: everything we build is{" "}
-          <a href="https://github.com/crimsonhaven-to" target="_blank" rel="noreferrer">
+          <a href="https://gitlab.ramon.moe/crimsonhaven-to" target="_blank" rel="noreferrer">
             on GitHub
           </a>
           , and issues, pull requests and kind words are all welcome offerings.

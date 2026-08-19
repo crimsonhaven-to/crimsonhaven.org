@@ -17,7 +17,7 @@ export default function Hero() {
         <div className="hero-actions">
           <a
             className="btn btn-primary"
-            href="https://github.com/crimsonhaven-to"
+            href="https://gitlab.ramon.moe/crimsonhaven-to"
             target="_blank"
             rel="noreferrer"
           >
@@ -26,7 +26,7 @@ export default function Hero() {
           </a>
           <a
             className="btn btn-ghost"
-            href="https://docs.crimsonhaven.to"
+            href="https://docs.crimsonhaven.org"
             target="_blank"
             rel="noreferrer"
           >

@@ -47,7 +47,7 @@ export default function Doctrine() {
           database and the client are enough to log in and browse; add the
           proxy, the companion and your sources as you grow. The{" "}
           <a
-            href="https://docs.crimsonhaven.to/getting-started/quick-start/"
+            href="https://docs.crimsonhaven.org/getting-started/quick-start/"
             target="_blank"
             rel="noreferrer"
           >

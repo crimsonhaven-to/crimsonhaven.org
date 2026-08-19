@@ -14,7 +14,7 @@ export default function OpenSource() {
             you keep the copyright notice, but she'd <em>so</em> appreciate a
             little link back home to{" "}
             <a
-              href="https://github.com/crimsonhaven-to"
+              href="https://gitlab.ramon.moe/crimsonhaven-to"
               target="_blank"
               rel="noreferrer"
             >
@@ -26,7 +26,7 @@ export default function OpenSource() {
           <div className="hero-actions">
             <a
               className="btn btn-primary"
-              href="https://github.com/crimsonhaven-to"
+              href="https://gitlab.ramon.moe/crimsonhaven-to"
               target="_blank"
               rel="noreferrer"
             >
@@ -35,7 +35,7 @@ export default function OpenSource() {
             </a>
             <a
               className="btn btn-ghost"
-              href="https://docs.crimsonhaven.to/getting-started/quick-start/"
+              href="https://docs.crimsonhaven.org/getting-started/quick-start/"
               target="_blank"
               rel="noreferrer"
             >

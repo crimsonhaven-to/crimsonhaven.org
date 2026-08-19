@@ -64,7 +64,7 @@ export default function RaiseYourCastle() {
       <div className="hero-actions castle-actions">
         <a
           className="btn btn-primary"
-          href="https://docs.crimsonhaven.to/getting-started/quick-start/"
+          href="https://docs.crimsonhaven.org/getting-started/quick-start/"
           target="_blank"
           rel="noreferrer"
         >
@@ -72,7 +72,7 @@ export default function RaiseYourCastle() {
         </a>
         <a
           className="btn btn-ghost"
-          href="https://docs.crimsonhaven.to/deployment/single-host/"
+          href="https://docs.crimsonhaven.org/deployment/single-host/"
           target="_blank"
           rel="noreferrer"
         >

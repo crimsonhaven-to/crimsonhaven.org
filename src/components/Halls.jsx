@@ -1,4 +1,4 @@
-const ORG = "https://github.com/crimsonhaven-to";
+const ORG = "https://gitlab.ramon.moe/crimsonhaven-to";
 
 const HALLS = [
   {
@@ -34,7 +34,7 @@ const HALLS = [
     role: "The secret",
     body: "Your own private repository of stream providers, the only piece that knows how to find streams. The public stack deliberately ships none.",
     stack: "TypeScript · private & yours",
-    href: "https://docs.crimsonhaven.to/self-hosting/sources/",
+    href: "https://docs.crimsonhaven.org/self-hosting/sources/",
     private: true,
   },
   {

@@ -1,6 +1,6 @@
 import lumi from "/lumi.png";
 
-const GITHUB_ORG = "https://github.com/crimsonhaven-to";
+const GITHUB_ORG = "https://gitlab.ramon.moe/crimsonhaven-to";
 
 export default function Nav() {
   return (
@@ -18,7 +18,7 @@ export default function Nav() {
           <a href="/#raise-your-castle">Raise your own</a>
           <a href="/#faq">Q&amp;A</a>
           <a href="/about/">About us</a>
-          <a href="https://docs.crimsonhaven.to" target="_blank" rel="noreferrer">
+          <a href="https://docs.crimsonhaven.org" target="_blank" rel="noreferrer">
             The Archives
           </a>
         </nav>
