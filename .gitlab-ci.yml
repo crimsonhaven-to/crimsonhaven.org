@@ -1,5 +1,4 @@
-# GitLab CI/CD — translated from .github/workflows/deploy.yml ("Deploy the Front
-# Gate"), which is left in place so the site can still be published from GitHub.
+# GitLab CI/CD for crimsonhaven.org ("Deploy the Front Gate").
 #
 # Builds the Vite + React site and publishes it to GitLab Pages on every push to
 # the default branch. GitLab Pages replaces the upload-pages-artifact / deploy-pages
