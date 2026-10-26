@@ -43,7 +43,7 @@ export default function Doctrine() {
       <aside className="lumi-says">
         <p className="lumi-says-label">Lumi says</p>
         <p>
-          You do <strong>not</strong> need all five halls to begin. A backend, a
+          You do <strong>not</strong> need every hall to begin. A backend, a
           database and the client are enough to log in and browse; add the
           proxy, the companion and your sources as you grow. The{" "}
           <a

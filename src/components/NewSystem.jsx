@@ -43,7 +43,7 @@ const ENVIRONMENTS = [
   {
     badge: "E3",
     name: "The companion",
-    body: "The extension: a real browser, a residential IP, header rewriting and CORS bypass at once. Streams flow CDN → viewer with nothing in between.",
+    body: "The extension, or the native app, which plays the same part: a real browser, a residential IP, header rewriting and CORS bypass at once. Streams flow CDN → viewer with nothing in between.",
   },
 ];
 

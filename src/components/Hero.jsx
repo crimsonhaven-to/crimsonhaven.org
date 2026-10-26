@@ -1,5 +1,5 @@
 import lumiHero from "../assets/lumi-hero.png";
-import { GitHubIcon } from "./Nav.jsx";
+import { GitLabIcon } from "./Nav.jsx";
 
 export default function Hero() {
   return (
@@ -10,9 +10,9 @@ export default function Hero() {
         <p className="hero-tagline">Self-host your own streaming sanctuary.</p>
         <p className="hero-lumi">
           "Welcome, mortal. I am <strong>Luminas Crimsonveil</strong>, Lumi to
-          my friends, and this is the home of everything we build. Five small
-          projects, one castle, all open source. Come in; I'll show you around
-          personally. ( ^ . ^ )"
+          my friends, and this is the home of everything we build. A handful
+          of small projects, one castle, all open source. Come in; I'll show
+          you around personally. ( ^ . ^ )"
         </p>
         <div className="hero-actions">
           <a
@@ -21,8 +21,8 @@ export default function Hero() {
             target="_blank"
             rel="noreferrer"
           >
-            <GitHubIcon />
-            Explore on GitHub
+            <GitLabIcon />
+            Explore on GitLab
           </a>
           <a
             className="btn btn-ghost"

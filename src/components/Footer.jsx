@@ -12,7 +12,7 @@ export default function Footer() {
         <nav className="footer-links" aria-label="Footer">
           <a href="/about/">About us · the court</a>
           <a href="https://gitlab.ramon.moe/crimsonhaven-to" target="_blank" rel="noreferrer">
-            GitHub · crimsonhaven-to
+            GitLab · crimsonhaven-to
           </a>
           <a href="https://docs.crimsonhaven.org" target="_blank" rel="noreferrer">
             The Royal Archives (docs)

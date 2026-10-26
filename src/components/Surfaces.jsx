@@ -27,9 +27,9 @@ const SURFACES = [
     body: "Point the backend at your own disk. It reads .nfo files, embedded tags or plain filenames, fetches a portrait from the archives, and direct-plays with full seeking.",
   },
   {
-    icon: "🗝️",
-    name: "The Vault",
-    body: "Favorites, multiple named watchlists with import and export, per-episode progress that syncs across devices, and a continue-watching shelf that remembers the exact minute.",
+    icon: "🎵",
+    name: "Music",
+    body: "Import playlists from Spotify, a link or a CSV, and the castle keeps a tagged copy on a share you own, fetched by a music provider you bring. When Spotify drops a song, yours stays. It plays in the background, on the lock screen and over Bluetooth.",
   },
 ];
 
@@ -39,9 +39,9 @@ export default function Surfaces() {
       <p className="eyebrow">The surfaces</p>
       <h2>Six wings under one roof</h2>
       <p className="section-lead">
-        One instance serves anime, shows, movies, manga, live TV and your own
-        local files, each behind the same login wall, the same accounts and the
-        same player. Every wing is optional; every wing is a toggle away.
+        One instance serves anime, shows, movies, manga, live TV, music and
+        your own local files, each behind the same login wall and the same
+        accounts. Every wing is optional; every wing is a toggle away.
       </p>
       <div className="card-grid card-grid-3">
         {SURFACES.map((s) => (

@@ -8,7 +8,7 @@ const CURATORS = [
     login: "4G0NYY",
     name: "4G0NYY",
     title: "The Castellan · founder & architect",
-    bio: "Just a guy who's far too bored. Crimson Haven is what that boredom built: five halls, one castle, all open source.",
+    bio: "Just a guy who's far too bored. Crimson Haven is what that boredom built: a handful of halls, one castle, all open source.",
   },
   {
     login: "Sige0",
@@ -111,9 +111,9 @@ export default function Court() {
         <p>
           Want to join the court? The gates are open: everything we build is{" "}
           <a href="https://gitlab.ramon.moe/crimsonhaven-to" target="_blank" rel="noreferrer">
-            on GitHub
+            on GitLab
           </a>
-          , and issues, pull requests and kind words are all welcome offerings.
+          , and issues, merge requests and kind words are all welcome offerings.
         </p>
       </aside>
     </section>

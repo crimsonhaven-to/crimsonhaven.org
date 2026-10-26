@@ -11,7 +11,11 @@ const QA = [
   },
   {
     q: "Do my visitors have to install the extension?",
-    a: "No. The companion is a pure upgrade. Without it, playback falls back to the edge proxy, and beneath that the backend floor guarantees that everything you own keeps working.",
+    a: "No. The companion is a pure upgrade, and the native app has it built in. Without either, playback falls back to the edge proxy, and beneath that the backend floor guarantees that everything you own keeps working.",
+  },
+  {
+    q: "Is there an app?",
+    a: "Yes. The native app wraps the same client for Windows, Linux and Android, keeps downloads as real files and needs no extension. It connects to any Crimson backend, and members download it from their instance once signed in.",
   },
   {
     q: "Can I start with just the backend and the client?",
@@ -23,7 +27,7 @@ const QA = [
   },
   {
     q: "What does it all cost?",
-    a: "A small VPS, roughly €5 a month, plus a free TMDB key. The edge proxy runs on the free tiers of Netlify and Cloudflare, and the extension is just a browser extension. Empresses appreciate a bargain.",
+    a: "A small VPS, roughly €5 a month, plus a free TMDB key. The edge proxy runs on the free tiers of Netlify and Cloudflare, and the extension is just a browser extension. Music costs disk, and the optional Lumi chatbot is the one thing billed per message. Empresses appreciate a bargain.",
   },
 ];
 

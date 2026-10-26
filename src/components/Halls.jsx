@@ -4,7 +4,7 @@ const HALLS = [
   {
     name: "crimson-backend",
     role: "The brain",
-    body: "Metadata, accounts, the login wall, grants and orchestration across 124 API operations. It knows everything, and it deliberately scrapes nothing.",
+    body: "Metadata, accounts, the login wall, grants and orchestration across 178 API operations. It knows everything, and it deliberately scrapes nothing.",
     stack: "Python · FastAPI · PostgreSQL",
     href: `${ORG}/crimson-backend`,
   },
@@ -14,6 +14,13 @@ const HALLS = [
     body: "The React single-page app your visitors actually see and click (search, catalogue, the Crimson Player) and the host for the in-browser sources engine.",
     stack: "React 19 · Vite · Tailwind CSS 4",
     href: `${ORG}/crimson-client`,
+  },
+  {
+    name: "crimson-native",
+    role: "The keep you carry",
+    body: "The client as a desktop app for Windows and Linux, and an Android app. Downloads become real files that never get evicted, and it plays the companion's part itself, so no extension is needed. Members download it from their own instance.",
+    stack: "Electron · Capacitor",
+    href: `${ORG}/crimson-native`,
   },
   {
     name: "crimson-proxy",
@@ -48,16 +55,17 @@ const HALLS = [
 
 export default function Halls() {
   return (
-    <section className="section" id="the-five-halls">
+    <section className="section" id="the-halls">
       <p className="eyebrow">What we build</p>
-      <h2>The five halls of the castle</h2>
+      <h2>The halls of the castle</h2>
       <p className="section-lead">
-        Crimson Haven is split across five small repositories under{" "}
+        Crimson Haven is split across small repositories under{" "}
         <a href={ORG} target="_blank" rel="noreferrer">
           crimsonhaven-to
         </a>
-        . Four are public; one (your sources) is private and yours. A sixth
-        hall, the Archives, documents them all.
+        . Five public ones make up the stack. Your sources are private and
+        yours, as are the optional backend overlay and music provider. The
+        Archives document them all.
       </p>
       <div className="card-grid card-grid-3">
         {HALLS.map((h) => (

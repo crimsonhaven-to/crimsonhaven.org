@@ -6,7 +6,7 @@ const PILLARS = [
   },
   {
     title: "Small pieces, honestly split",
-    body: "One backend for identity and metadata, one client your visitors see, one edge proxy, one tiny companion extension. None of them is enormous, and three are enough to begin.",
+    body: "One backend for identity and metadata, one client your visitors see, one edge proxy, one tiny companion extension and one native app. None of them is enormous, and three are enough to begin.",
     icon: "🦇",
   },
   {
@@ -26,7 +26,8 @@ export default function WhatWeDo() {
         You run it on your own server; your members log in behind a
         members-only wall and browse a beautiful catalogue of titles with rich
         metadata, accounts, favorites and watch-progress sync. Movies, series,
-        anime, manga, live TV and your own local library, all under one roof.
+        anime, manga, live TV, music and your own local library, all under one
+        roof, in the browser or in the desktop and Android app.
       </p>
       <div className="card-grid card-grid-3">
         {PILLARS.map((p) => (

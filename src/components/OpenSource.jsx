@@ -1,5 +1,5 @@
 import lumiPeace from "../assets/lumi-peace.png";
-import { GitHubIcon } from "./Nav.jsx";
+import { GitLabIcon } from "./Nav.jsx";
 
 export default function OpenSource() {
   return (
@@ -30,7 +30,7 @@ export default function OpenSource() {
               target="_blank"
               rel="noreferrer"
             >
-              <GitHubIcon />
+              <GitLabIcon />
               Visit the organisation
             </a>
             <a

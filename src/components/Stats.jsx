@@ -2,7 +2,7 @@
 // the repos: openapi.json (operations), iptv-org index size, the docs'
 // quick-start claim, and the CDN-to-viewer byte path.
 const STATS = [
-  { value: "124", label: "API operations in the brain" },
+  { value: "178", label: "API operations in the brain" },
   { value: "6", label: "media surfaces under one roof" },
   { value: "10,000+", label: "free-to-air live channels" },
   { value: "30 min", label: "from zero to a working castle" },

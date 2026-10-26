@@ -1,6 +1,6 @@
 import lumi from "/lumi.png";
 
-const GITHUB_ORG = "https://gitlab.ramon.moe/crimsonhaven-to";
+const GITLAB_ORG = "https://gitlab.ramon.moe/crimsonhaven-to";
 
 export default function Nav() {
   return (
@@ -13,7 +13,7 @@ export default function Nav() {
         <nav className="nav-links" aria-label="Sections">
           {/* Root-relative anchors so they work from /about/ too. */}
           <a href="/#what-we-do">What we do</a>
-          <a href="/#the-five-halls">The halls</a>
+          <a href="/#the-halls">The halls</a>
           <a href="/#under-the-hood">Under the hood</a>
           <a href="/#raise-your-castle">Raise your own</a>
           <a href="/#faq">Q&amp;A</a>
@@ -22,12 +22,20 @@ export default function Nav() {
             The Archives
           </a>
         </nav>
-        <a className="btn btn-ghost nav-github" href={GITHUB_ORG} target="_blank" rel="noreferrer">
-          <GitHubIcon />
-          <span>GitHub</span>
+        <a className="btn btn-ghost nav-gitlab" href={GITLAB_ORG} target="_blank" rel="noreferrer">
+          <GitLabIcon />
+          <span>GitLab</span>
         </a>
       </div>
     </header>
+  );
+}
+
+export function GitLabIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+      <path d="m23.6 9.6-.03-.09-3.26-8.5a.85.85 0 0 0-1.62.06l-2.2 6.74H7.5L5.3 1.07a.85.85 0 0 0-1.62-.06L.43 9.5l-.03.09a6.05 6.05 0 0 0 2 7l.01.01.03.02 4.97 3.72 2.46 1.86 1.5 1.13a1 1 0 0 0 1.22 0l1.5-1.13 2.46-1.86 5-3.74.01-.01a6.05 6.05 0 0 0 2.04-7Z" />
+    </svg>
   );
 }
 

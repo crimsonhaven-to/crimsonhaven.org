@@ -19,7 +19,22 @@ const FEATURES = [
   {
     icon: "👑",
     title: "The admin wing",
-    body: "Ten dashboard tabs cover users, invites, API keys, source health, cache, downloads and a security ledger that remembers every denied knock at the gate for ninety days.",
+    body: "Thirteen dashboard tabs cover users, invites, bridge keys, source health, metrics, cache, downloads, music, Lumi and a security ledger that remembers every denied knock at the gate for ninety days.",
+  },
+  {
+    icon: "🗝️",
+    title: "The Vault",
+    body: "Favorites, named watchlists with import and export, per-episode progress synced across devices, episodes saved for offline viewing, and a Crimson Wrapped that looks back on your year.",
+  },
+  {
+    icon: "🌹",
+    title: "Lumi, in person",
+    body: "An optional chatbot drawer where members ask Lumi what to watch and she answers from your own catalogue, with a button straight to the episode. Off by default, and granted member by member.",
+  },
+  {
+    icon: "📅",
+    title: "Never miss a night",
+    body: "A weekly airing calendar from AniList. Members follow a title with one bell and, if you switch it on, get an email when a new episode of it airs.",
   },
   {
     icon: "🕯️",
@@ -34,7 +49,7 @@ const FEATURES = [
   {
     icon: "📱",
     title: "Feels like an app",
-    body: "Installable as a PWA, with Discord Rich Presence, a changelog drawn from GitHub Releases, a welcome tour for newcomers and themes down to a suspiciously cute light mode.",
+    body: "Installable as a PWA or as the native desktop and Android app, with Discord Rich Presence, a changelog drawn from GitHub Releases, a welcome tour for newcomers and themes down to a suspiciously cute light mode.",
   },
   {
     icon: "🦇",
