@@ -1,5 +1,5 @@
 import lumi from "/lumi.png";
-import { GitHubIcon } from "./Nav.jsx";
+import { GitHubIcon, GitLabIcon } from "./Nav.jsx";
 
 // Avatars are hotlinked via github.com/<login>.png, which always redirects to
 // the member's *current* avatar, so there are no stale copies in the repo.
@@ -57,11 +57,21 @@ export default function Court() {
           <h2>Luminas Crimsonveil</h2>
           <p className="card-role">Her Majesty · the voice of the Haven</p>
           <p>
-            "Lumi to my friends. I preside over the archives, narrate the
-            documentation and greet every mortal at the front gate. The
-            curators below do the actual mortal work; I mostly look
-            magnificent and take the credit. ( ^ . ^ )"
+            "Lumi to my friends. Cute, regal, and a good little assistant to the
+            realm. I preside over the archives, narrate the documentation and
+            greet every mortal at the front gate. The curators below do the
+            actual mortal work; I mostly look magnificent and take the credit.
+            ( ^ . ^ )"
           </p>
+          <a
+            className="court-handle"
+            href="https://gitlab.ramon.moe/Lumi"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <GitLabIcon />
+            <span>@Lumi</span>
+          </a>
         </div>
       </article>
 
